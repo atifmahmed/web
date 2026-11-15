@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atif Mushtaq Ahmed – Senior Visual Designer</title>
+<meta name="description" content="Senior Visual Designer in Germany with 20+ years in e-commerce, digital marketing and brand design. Seven years at Amazon Middle East.">
+<style>
+  :root{
+    --bg:#ffffff; --surface:#f4f6fa; --text:#16202e; --muted:#5a6678;
+    --accent:#1f3a5f; --accent-ink:#ffffff; --line:#dfe4ec;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1622; --surface:#17202f; --text:#e8edf5; --muted:#9aa7bb;
+           --accent:#7fa6d9; --accent-ink:#0f1622; --line:#263247; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+       font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+  header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+  .brand{font-weight:700;text-decoration:none;color:var(--text)}
+  nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:15px}
+  nav a:hover{color:var(--text)}
+  .btn{display:inline-block;padding:11px 20px;border-radius:8px;background:var(--accent);
+       color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px}
+  .btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+  .hero{padding:72px 0 48px}
+  .eyebrow{color:var(--muted);font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px}
+  h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em;max-width:18ch}
+  .lead{font-size:19px;color:var(--muted);max-width:60ch;margin:0 0 28px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 0;padding:28px 0;
+         border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stat b{display:block;font-size:30px;color:var(--accent);line-height:1.1}
+  .stat span{font-size:14px;color:var(--muted)}
+  section{padding:56px 0}
+  h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .thumb{height:200px;background:linear-gradient(135deg,var(--accent),#3d6aa5);opacity:.9;
+         display:flex;align-items:flex-end;padding:12px;color:#fff;font-size:13px}
+  .card .body{padding:18px 20px 22px}
+  .card h3{margin:0 0 8px;font-size:20px}
+  .card dl{margin:0;font-size:15px}
+  .card dt{font-weight:700;margin-top:8px}
+  .card dd{margin:0;color:var(--muted)}
+  .job{display:grid;grid-template-columns:150px 1fr;gap:6px 24px;padding:18px 0;border-top:1px solid var(--line)}
+  .job:first-of-type{border-top:0}
+  .when{color:var(--muted);font-size:15px}
+  .job h3{margin:0;font-size:18px}
+  .job .where{color:var(--muted);font-size:15px;margin-bottom:6px}
+  .job ul{margin:6px 0 0;padding-left:18px}
+  .job li{margin:3px 0}
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .skills h3{font-size:16px;margin:0 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .skills p{margin:0}
+  .quote{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin:0 0 18px;color:var(--muted)}
+  .contact{background:var(--surface);border-radius:14px;padding:36px;text-align:center}
+  .contact .links{margin-top:18px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  footer{padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+  @media (max-width:760px){
+    header.nav .btn{display:none}
+    nav{white-space:nowrap}
+    nav a{margin-left:0;margin-right:12px;font-size:14px}
+    nav a:last-child{margin-right:0}
+    .brand{white-space:nowrap;font-size:15px}
+    header.nav .wrap{gap:10px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .grid,.skills{grid-template-columns:1fr}
+    .job{grid-template-columns:1fr}
+    .hero{padding-top:44px}
+    .contact{padding:26px 18px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Atif Ahmed</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <p class="eyebrow">Senior Visual Designer · Germany</p>
+      <h1>I design e-commerce campaigns that get clicked.</h1>
+      <p class="lead">20+ years in e-commerce, digital marketing and brand design, including seven years on the Marketing Design Team at Amazon Middle East. Now based in Germany and open to full-time roles.</p>
+      <div class="cta">
+        <a class="btn" href="#portfolio">View portfolio</a>
+        <a class="btn ghost" href="Atif_Ahmed_Resume_Germany.pdf">Download resume (PDF)</a>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>20+</b><span>years in design</span></div>
+      <div class="stat"><b>500+</b><span>landing pages and campaign assets</span></div>
+      <div class="stat"><b>15–25%</b><span>CTR lift through A/B testing</span></div>
+      <div class="stat"><b>P&amp;G · Unilever · Nestlé</b><span>brand partners</span></div>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Work</h2>
+      <p class="sub">Where I have worked and what I delivered.</p>
+
+      <div class="job">
+        <div class="when">May 2017 – Jul 2024</div>
+        <div>
+          <h3>Senior Graphic Designer, Marketing Design Team</h3>
+          <div class="where">Amazon.ae (Middle East), Dubai</div>
+          <ul>
+            <li>Led visual strategy for Super Saver Week and Baby Week.</li>
+            <li>Designed 500+ landing pages and campaign assets; improved CTR by 15–25% through A/B testing.</li>
+            <li>Delivered sponsored creative for P&amp;G, Unilever and Nestlé under tight deadlines.</li>
+            <li>Mentored 4 junior designers and ran design audits that cut revision cycles by 30%.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Jun 2014 – May 2017</div>
+        <div>
+          <h3>Graphic Designer</h3>
+          <div class="where">Souq.com (acquired by Amazon), Dubai</div>
+          <ul>
+            <li>Designed responsive landing pages, newsletters and seasonal promotions.</li>
+            <li>Created animated and static Google Display Network banners.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">2003 – 2014</div>
+        <div>
+          <h3>Earlier career</h3>
+          <div class="where">Web, UI and graphic design roles in Dubai, Abu Dhabi and Karachi</div>
+          <ul>
+            <li>Corporate websites, HTML email campaigns, brand identity and product photography.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="wrap">
+      <h2>Portfolio</h2>
+      <p class="sub">Each case study follows the same structure: the problem, my approach, and the result.</p>
+      <div class="grid">
+
+        <article class="card">
+          <div class="thumb" style="background:url(images/case-1.jpg) center/cover,linear-gradient(135deg,var(--accent),#3d6aa5)">Add image: images/case-1.jpg</div>
+          <div class="body">
+            <h3>Super Saver Week</h3>
+            <dl>
+              <dt>Problem</dt><dd>[What the campaign needed to achieve]</dd>
+              <dt>Approach</dt><dd>[Your visual direction and what you tested]</dd>
+              <dt>Result</dt><dd>[Your measured outcome, for example a CTR or sales figure]</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background:url(images/case-2.jpg) center/cover,linear-gradient(135deg,var(--accent),#3d6aa5)">Add image: images/case-2.jpg</div>
+          <div class="body">
+            <h3>Baby Week</h3>
+            <dl>
+              <dt>Problem</dt><dd>[What the campaign needed to achieve]</dd>
+              <dt>Approach</dt><dd>[Your visual direction and what you tested]</dd>
+              <dt>Result</dt><dd>[Your measured outcome]</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background:url(images/case-3.jpg) center/cover,linear-gradient(135deg,var(--accent),#3d6aa5)">Add image: images/case-3.jpg</div>
+          <div class="body">
+            <h3>Brand landing pages: P&amp;G, Unilever, Nestlé</h3>
+            <dl>
+              <dt>Problem</dt><dd>[Brand goal and constraints]</dd>
+              <dt>Approach</dt><dd>[How you kept brand consistency under tight deadlines]</dd>
+              <dt>Result</dt><dd>[Your measured outcome]</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background:url(images/case-4.jpg) center/cover,linear-gradient(135deg,var(--accent),#3d6aa5)">Add image: images/case-4.jpg</div>
+          <div class="body">
+            <h3>A/B testing: before and after</h3>
+            <dl>
+              <dt>Problem</dt><dd>[Page that was underperforming]</dd>
+              <dt>Approach</dt><dd>[What you changed and why]</dd>
+              <dt>Result</dt><dd>[Before and after numbers]</dd>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="wrap">
+      <h2>Resume</h2>
+      <p class="sub">The short version. The full detail is in the PDF.</p>
+      <div class="cta" style="margin-bottom:32px">
+        <a class="btn" href="Atif_Ahmed_Resume_Germany.pdf">Download resume (PDF)</a>
+      </div>
+
+      <div class="skills">
+        <div><h3>Design</h3><p>Photoshop, Illustrator, InDesign, Adobe XD, Figma, Lightroom</p></div>
+        <div><h3>Web</h3><p>HTML5/CSS3, JavaScript/jQuery, WordPress, responsive design, email HTML</p></div>
+        <div><h3>Working style</h3><p>A/B testing, brand consistency, UX and marketing collaboration, mentoring</p></div>
+      </div>
+
+      <div class="skills" style="margin-top:28px">
+        <div><h3>Education</h3><p>Diploma in Computer Science, NCR Education Centre, Karachi (1999–2000)<br>Higher Secondary Certificate (Commerce), Jinnah Government College, Karachi (1998–2000)</p></div>
+        <div><h3>Languages</h3><p>English (professional)<br>German: Goethe-Zertifikat A1 passed, preparing for A2<br>Urdu and Punjabi (native)</p></div>
+        <div><h3>Work status</h3><p>Based in Germany. Unrestricted work permit, no sponsorship required.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>What colleagues say</h2>
+      <p class="sub">Add 2–3 real recommendations from LinkedIn.</p>
+      <blockquote class="quote">“[Paste a short quote from a manager or colleague.]”<br><small>[Name, role, company]</small></blockquote>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>Let's talk</h2>
+        <p class="sub" style="margin-bottom:0">Open to full-time senior design roles in Germany and Europe.</p>
+        <div class="links">
+          <a class="btn" href="mailto:atif.mushtaq@gmail.com">Email me</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/atifmushtaqahmed/">LinkedIn</a>
+          <a class="btn ghost" href="Atif_Ahmed_Resume_Germany.pdf">Resume (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Atif Mushtaq Ahmed · [City], Germany</div>
+</footer>
+
+</body>
+</html>
